@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_J32" info="Bejelentés szállításról" mainDocumentId="NAV_J32" major="1" minor="29" mukodesiMod="NORMAL" name="NAV_J32" templateType="single" tipus="VALTOZAS_BEJELENTO" webDefaultLength="4" webInfo="Bejelentés szállításról" webName="NAV_J32" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_J32" info="Bejelentés szállításról" mainDocumentId="NAV_J32" major="1" minor="30" mukodesiMod="NORMAL" name="NAV_J32" templateType="single" tipus="VALTOZAS_BEJELENTO" webDefaultLength="4" webInfo="Bejelentés szállításról" webName="NAV_J32" webOnell="false">
     <Form id="NAV_J32" name="NAV_J32" webDefaultLength="4" webInfo="Bejelentés szállításról" webName="NAV_J32">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -5751,369 +5751,366 @@
         </Menu>
         <Message id="1" msgLevel="warning">
             <CalcId>164</CalcId>
-            <Msg>A bejelentés visszavonása esetén nem tölthető! (Hibakód=&lt;164&gt;)</Msg>
+            <CalcId>144</CalcId>
+            <Msg>[A szállítás adatai] A szállítás adatokat ki kell tölteni, ha nem a bejelentés visszavonása van bejelölve. (Hibakód=&lt;M122&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="warning">
             <CalcId>165</CalcId>
-            <Msg>A bejelentés visszavonása esetén nem tölthető! (Hibakód=&lt;165&gt;)</Msg>
+            <CalcId>145</CalcId>
+            <Msg>[Termék adatok] A termék adatokat ki kell tölteni, ha nem a bejelentés visszavonása van bejelölve. (Hibakód=&lt;M123&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="warning">
             <CalcId>163</CalcId>
             <Msg>Az aláírás panel csak azonosítás nélküli belépés esetén tölthető! (Hibakód=&lt;163&gt;)</Msg>
         </Message>
         <Message id="4" msgLevel="fatalerror">
-            <CalcId>101000</CalcId>
+            <CalcId>14</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Az "Adószáma" vagy az "Adóazonosító jel" vagy a "Közösségi adószáma" kitöltése kötelező.  (Hibakód=&lt;M017&gt;)</Msg>
         </Message>
         <Message id="5" msgLevel="fatalerror">
-            <CalcId>101001</CalcId>
+            <CalcId>21</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Ha a "Bejelentés típusa" rovatot kitöltötte és az 2-es vagy 4-es, akkor az "Engedély száma" vagy "Nyilvántartási szám"  megadása kötelező!  (Hibakód=&lt;M018&gt;)</Msg>
         </Message>
         <Message id="6" msgLevel="fatalerror">
-            <CalcId>101002</CalcId>
+            <CalcId>27</CalcId>
             <Msg>[Kérelem azonosítása/Kérelem azonosítása] Ha a "Javítás" mezőt kitöltötte, akkor a "Hivatkozott ügyszám" kitöltése kötelező!  (Hibakód=&lt;M019&gt;)</Msg>
         </Message>
         <Message id="7" msgLevel="fatalerror">
-            <CalcId>101003</CalcId>
+            <CalcId>30</CalcId>
             <Msg>[Kérelem azonosítása/Kérelem azonosítása] Ha az "Újraküldés felhívás alapján" mezőt kitöltötte, akkor a "Hivatkozott ügyszám" kitöltése kötelező!  (Hibakód=&lt;M020&gt;)</Msg>
         </Message>
         <Message id="8" msgLevel="fatalerror">
-            <CalcId>101004</CalcId>
-            <CalcId>101005</CalcId>
-            <CalcId>101006</CalcId>
-            <CalcId>101007</CalcId>
-            <CalcId>101008</CalcId>
-            <CalcId>101009</CalcId>
-            <CalcId>101010</CalcId>
-            <CalcId>101011</CalcId>
-            <CalcId>101012</CalcId>
-            <CalcId>101013</CalcId>
-            <CalcId>101014</CalcId>
-            <CalcId>101015</CalcId>
-            <CalcId>101016</CalcId>
-            <CalcId>101017</CalcId>
-            <CalcId>101018</CalcId>
-            <CalcId>101019</CalcId>
-            <CalcId>101020</CalcId>
-            <CalcId>101021</CalcId>
-            <CalcId>101022</CalcId>
-            <CalcId>101023</CalcId>
-            <CalcId>101024</CalcId>
-            <CalcId>101025</CalcId>
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100012</CalcId>
+            <CalcId>100013</CalcId>
+            <CalcId>100014</CalcId>
+            <CalcId>100015</CalcId>
+            <CalcId>100016</CalcId>
+            <CalcId>100017</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100019</CalcId>
+            <CalcId>100020</CalcId>
+            <CalcId>100021</CalcId>
+            <CalcId>100022</CalcId>
             <Msg>[Termék adatok/Termék adatok] A termék összes kötelező adatát ki kell tölteni!  (Hibakód=&lt;M105&gt;)</Msg>
         </Message>
         <Message id="9" msgLevel="fatalerror">
-            <CalcId>101026</CalcId>
+            <CalcId>122</CalcId>
             <Msg>[Kérelem azonosítása/ Kérelem azonosítása] Ha a  "Hivatkozott ügyszám" kitöltött, akkor a "Javítás" vagy  "Újraküldés felhívás alapján" kitöltése kötelező!  (Hibakód=&lt;M021&gt;)</Msg>
         </Message>
         <Message id="10" msgLevel="fatalerror">
-            <CalcId>101027</CalcId>
+            <CalcId>135</CalcId>
             <Msg>[Termék adatok/Termék adatok] [02] Ha a "Bejelentés visszavonása" mezőt nem jelölte, akkor a  "Mennyisége" mezőt ki kell tölteni és az nem lehet nulla!  (Hibakód=&lt;M106&gt;)</Msg>
         </Message>
         <Message id="11" msgLevel="fatalerror">
-            <CalcId>101028</CalcId>
+            <CalcId>143</CalcId>
             <Msg>[Kérelem azonosítása/Bejelentés típus] Ha a bejelentés típusa = 5, akkor a székhely adatokat kell megadni!  (Hibakód=&lt;M022&gt;)</Msg>
         </Message>
         <Message id="12" msgLevel="fatalerror">
-            <CalcId>101029</CalcId>
+            <CalcId>146</CalcId>
             <Msg>[Kérelem azonosítása/ Kérelem azonosítása] Bejelentés visszavonásakor a Javítás mező kitöltése kötelező!  (Hibakód=&lt;M023&gt;)</Msg>
         </Message>
         <Message id="13" msgLevel="error">
-            <CalcId>101030</CalcId>
-            <CalcId>100002</CalcId>
-            <CalcId>100003</CalcId>
+            <CalcId>100023</CalcId>
+            <CalcId>100024</CalcId>
+            <CalcId>100025</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
-        <Message id="14" msgLevel="warning">
-            <CalcId>144</CalcId>
-            <CalcId>145</CalcId>
-            <Msg>(Hibakód=&lt;m006&gt;)</Msg>
-        </Message>
-        <Message id="15" msgLevel="fatalerror">
+        <Message id="14" msgLevel="fatalerror">
             <CalcId>3</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Az adószám hibás!  (Hibakód=&lt;M003&gt;)</Msg>
         </Message>
-        <Message id="16" msgLevel="fatalerror">
+        <Message id="15" msgLevel="fatalerror">
             <CalcId>4</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Az adószám és az adóazonosító jele egyszerre nem lehet kitöltve!  (Hibakód=&lt;M004&gt;)</Msg>
         </Message>
-        <Message id="17" msgLevel="fatalerror">
+        <Message id="16" msgLevel="fatalerror">
             <CalcId>1</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Az adóazonosító jel CDV hibás!  (Hibakód=&lt;M001&gt;)</Msg>
         </Message>
-        <Message id="18" msgLevel="fatalerror">
+        <Message id="17" msgLevel="fatalerror">
             <CalcId>2</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Az adószám és az adóazonosító jele egyszerre nem lehet kitöltve!  (Hibakód=&lt;M002&gt;)</Msg>
         </Message>
-        <Message id="19" msgLevel="fatalerror">
+        <Message id="18" msgLevel="fatalerror">
             <CalcId>19</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Nem adható meg egyszerre az Engedélyszám és a Nyilvántartási szám!   (Hibakód=&lt;M024&gt;)</Msg>
         </Message>
-        <Message id="20" msgLevel="fatalerror">
+        <Message id="19" msgLevel="fatalerror">
             <CalcId>22</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Nem adható meg az Engedélyszám, ha a Bejelentés típusa 4-es!   (Hibakód=&lt;M025&gt;)</Msg>
         </Message>
-        <Message id="21" msgLevel="fatalerror">
+        <Message id="20" msgLevel="fatalerror">
             <CalcId>23</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Az Engedélyszám megadása kötelező, ha a Bejelentés típusa 2-es!   (Hibakód=&lt;M026&gt;)</Msg>
         </Message>
-        <Message id="22" msgLevel="fatalerror">
+        <Message id="21" msgLevel="fatalerror">
             <CalcId>137</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Az egedélyszámot, a HU-val együtt 13 karakter hosszan kell kitölteni!   (Hibakód=&lt;M027&gt;)</Msg>
         </Message>
-        <Message id="23" msgLevel="fatalerror">
+        <Message id="22" msgLevel="fatalerror">
             <CalcId>11</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Hibás az engedélyszám formátuma!  (Hibakód=&lt;M028&gt;)</Msg>
         </Message>
-        <Message id="24" msgLevel="fatalerror">
+        <Message id="23" msgLevel="fatalerror">
             <CalcId>139</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Ha a Bejelentés típusa 2-es, akkor az Engedélyszám 10. pozíciója csak 1-es vagy 6-os lehet!  (Hibakód=&lt;M029&gt;)</Msg>
         </Message>
-        <Message id="25" msgLevel="fatalerror">
+        <Message id="24" msgLevel="fatalerror">
             <CalcId>156</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Ha a Bejelentés típusa 5-ös, akkor az Engedélyszám 10. pozíciója 3, 6 vagy C lehet!  (Hibakód=&lt;M030&gt;)</Msg>
         </Message>
-        <Message id="26" msgLevel="fatalerror">
+        <Message id="25" msgLevel="fatalerror">
             <CalcId>20</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Ha az "Engedélyszáma" mezőt kitöltötte, akkor a "Nyilvántartási szám" mezőt nem lehet kitölteni!   (Hibakód=&lt;M011&gt;)</Msg>
         </Message>
-        <Message id="27" msgLevel="fatalerror">
+        <Message id="26" msgLevel="fatalerror">
             <CalcId>24</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Ha a "Bejelentés típusa" mezőt kitöltötte és az 2-es vagy 5-ös, akkor a "Nyilvántartási szám" mezőt nem lehet kitölteni!  (Hibakód=&lt;M012&gt;)</Msg>
         </Message>
-        <Message id="28" msgLevel="fatalerror">
+        <Message id="27" msgLevel="fatalerror">
             <CalcId>25</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Ha a "Bejelentés típusa" mezőt kitöltötte és az 4-es, akkor a "Nyilvántartási szám" mező kitöltése kötelező!  (Hibakód=&lt;M013&gt;)</Msg>
         </Message>
-        <Message id="29" msgLevel="fatalerror">
+        <Message id="28" msgLevel="fatalerror">
             <CalcId>138</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] A "Nyilvántartási szám" mezőt 13 karakter hosszan kell kitölteni!  (Hibakód=&lt;M014&gt;)</Msg>
         </Message>
-        <Message id="30" msgLevel="fatalerror">
+        <Message id="29" msgLevel="fatalerror">
             <CalcId>26</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] A "Nyilvántartási szám" mező első kettő karaktere HU, a 3-11 karakter szám lehet.   (Hibakód=&lt;M015&gt;)</Msg>
         </Message>
-        <Message id="31" msgLevel="fatalerror">
+        <Message id="30" msgLevel="fatalerror">
             <CalcId>28</CalcId>
             <Msg>[Kérelem azonosítása/Kérelem azonosítása] Ha a "Javítás" jelölt, akkor az "Újraküldés felhívás alapján" nem lehet jelölt.   (Hibakód=&lt;M007&gt;)</Msg>
         </Message>
-        <Message id="32" msgLevel="fatalerror">
+        <Message id="31" msgLevel="fatalerror">
             <CalcId>29</CalcId>
             <Msg>[Kérelem azonosítása/Kérelem azonosítása] Ha az "Újraküldés felhívás alapján" jelölt, akkor a "Javítás" nem lehet jelölt.   (Hibakód=&lt;M008&gt;)</Msg>
         </Message>
-        <Message id="33" msgLevel="fatalerror">
+        <Message id="32" msgLevel="fatalerror">
             <CalcId>10</CalcId>
             <Msg>[Aláírás/Aláírás] A keltezés dátuma hibás!  (Hibakód=&lt;M005&gt;)</Msg>
         </Message>
-        <Message id="34" msgLevel="fatalerror">
+        <Message id="33" msgLevel="fatalerror">
             <CalcId>123</CalcId>
             <Msg>[Aláírás/Aláírás] A keltezés dátuma nem lehet korábbi a mai napnál!  (Hibakód=&lt;M006&gt;)</Msg>
         </Message>
-        <Message id="35" msgLevel="fatalerror">
+        <Message id="34" msgLevel="fatalerror">
             <CalcId>129</CalcId>
             <Msg>[Aláírás/Aláírás] A bejelentő azonosítót 10 karakter hosszan kell megadni!   (Hibakód=&lt;M009&gt;)</Msg>
         </Message>
-        <Message id="36" msgLevel="fatalerror">
+        <Message id="35" msgLevel="fatalerror">
             <CalcId>13</CalcId>
             <Msg>[Aláírás/Aláírás] Az adóazonosítójel CDV hibás!  (Hibakód=&lt;M010&gt;)</Msg>
         </Message>
-        <Message id="37" msgLevel="fatalerror">
+        <Message id="36" msgLevel="fatalerror">
             <CalcId>33</CalcId>
             <Msg>[A szállítás adatai/Feladó adatai] A Szállítási okmány szám megadása kötelező, ha a Bejelentés típusa 1-es , 2-es, 4-es vagy 6-os!   (Hibakód=&lt;M051&gt;)</Msg>
         </Message>
-        <Message id="38" msgLevel="fatalerror">
+        <Message id="37" msgLevel="fatalerror">
             <CalcId>34</CalcId>
             <Msg>[Azonosító adatok/Azonosító adatok] Ha a "Bejelentés típusa" kitöltött és az 4-es vagy 5-ös, akkor a "Feladó közösségi adószáma" megadása kötelező.  (Hibakód=&lt;M016&gt;)</Msg>
         </Message>
-        <Message id="39" msgLevel="fatalerror">
+        <Message id="38" msgLevel="fatalerror">
             <CalcId>35</CalcId>
             <Msg>[A szállítás adatai/Feladó adatai] A Feladás időpontjának megadása kötelező, ha a Bejelentés típusa 4-es!    (Hibakód=&lt;M052&gt;)</Msg>
         </Message>
-        <Message id="40" msgLevel="fatalerror">
+        <Message id="39" msgLevel="fatalerror">
             <CalcId>36</CalcId>
             <Msg>[A szállítás adatai/Feladó adatai] A feladás időpontját csak 4-es bejelentés típus választásakor kell kitölteni!  (Hibakód=&lt;M053&gt;)</Msg>
         </Message>
-        <Message id="41" msgLevel="fatalerror">
+        <Message id="40" msgLevel="fatalerror">
             <CalcId>37</CalcId>
             <Msg>[A szállítás adatai/Fuvarozó adatai] A fuvarozó nevének megadása kötelező, ha a Bejelentés típusa 1-es vagy 6-os!   (Hibakód=&lt;M054&gt;)</Msg>
         </Message>
-        <Message id="42" msgLevel="fatalerror">
+        <Message id="41" msgLevel="fatalerror">
             <CalcId>38</CalcId>
             <Msg>[A szállítás adatai/Fuvarozó adatai] A fuvarozó nevét 1-es, vagy 6-os  bejelentés típus választásakor kell megadni!   (Hibakód=&lt;M055&gt;)</Msg>
         </Message>
-        <Message id="43" msgLevel="fatalerror">
+        <Message id="42" msgLevel="fatalerror">
             <CalcId>39</CalcId>
             <Msg>[A szállítás adatai/Fuvarozó adatai] Ajármű típusának megadása kötelező, ha a bejelentés típusa 1-es vagy 6-os!   (Hibakód=&lt;M056&gt;)</Msg>
         </Message>
-        <Message id="44" msgLevel="fatalerror">
+        <Message id="43" msgLevel="fatalerror">
             <CalcId>40</CalcId>
             <Msg>[A szállítás adatai/Fuvarozó adatai] Ajármű típusának megadása kötelező, ha a bejelentés típusa 1-es vagy 6-os!   (Hibakód=&lt;M057&gt;)</Msg>
         </Message>
-        <Message id="45" msgLevel="fatalerror">
+        <Message id="44" msgLevel="fatalerror">
             <CalcId>41</CalcId>
             <Msg>[A szállítás adatai/Fuvarozó adatai] A jármű típusának megadása kötelező, ha a bejelentés típusa 1-es vagy 6-os!   (Hibakód=&lt;M058&gt;)</Msg>
         </Message>
-        <Message id="46" msgLevel="fatalerror">
+        <Message id="45" msgLevel="fatalerror">
             <CalcId>42</CalcId>
             <Msg>[A szállítás adatai/Fuvarozó adatai] A jármű forgalmi rendszámát nem kell megadni, ha a bejelentés típus 2-es, 4-es vagy 5-ös!  (Hibakód=&lt;M059&gt;)</Msg>
         </Message>
-        <Message id="47" msgLevel="fatalerror">
+        <Message id="46" msgLevel="fatalerror">
             <CalcId>43</CalcId>
             <Msg>[A szállítás adatai/Szállítmány címzettjének adatai] A szállítmány címzettjének nevét kötelező megadni, ha a bejelentés típus 1-es vagy 6-os!  (Hibakód=&lt;M060&gt;)</Msg>
         </Message>
-        <Message id="48" msgLevel="fatalerror">
+        <Message id="47" msgLevel="fatalerror">
             <CalcId>44</CalcId>
             <Msg>[A szállítás adatai/Szállítmány címzettjének adatai] A szállítmány címzettjének nevét nem kell megadni, ha a Bejelentés típusa 2-es, 4-es vagy 5-ös!  (Hibakód=&lt;M061&gt;)</Msg>
         </Message>
-        <Message id="49" msgLevel="fatalerror">
+        <Message id="48" msgLevel="fatalerror">
             <CalcId>45</CalcId>
             <Msg>[A szállítás adatai/Szállítmány címzettjének adatai] A címzett-országkódjának megadása kötelező, ha a Bejelentés típusa 1-es vagy 6-os!  (Hibakód=&lt;M062&gt;)</Msg>
         </Message>
-        <Message id="50" msgLevel="fatalerror">
+        <Message id="49" msgLevel="fatalerror">
             <CalcId>46</CalcId>
             <Msg>[A szállítás adatai/Szállítmány címzettjének adatai]  A címzett-országkódját nem kell megadni, ha a bejelentés típus 2-es, 4-es vagy 5-ös!  (Hibakód=&lt;M063&gt;)</Msg>
         </Message>
-        <Message id="51" msgLevel="fatalerror">
+        <Message id="50" msgLevel="fatalerror">
             <CalcId>47</CalcId>
             <Msg>[A szállítás adatai/Szállítmány címzettjének adatai]  A címzett-irányítószámot kötelező megadni, ha a bejelentés típus 1-es vagy 6-os!  (Hibakód=&lt;M064&gt;)</Msg>
         </Message>
-        <Message id="52" msgLevel="fatalerror">
+        <Message id="51" msgLevel="fatalerror">
             <CalcId>48</CalcId>
             <Msg>[A szállítás adatai/Szállítmány címzettjének adatai]  A címzett-irányítószámot nem kell megadni, ha a bejelentés típus 2-es, 4-es vagy 5-ös!  (Hibakód=&lt;M065&gt;)</Msg>
         </Message>
-        <Message id="53" msgLevel="fatalerror">
+        <Message id="52" msgLevel="fatalerror">
             <CalcId>49</CalcId>
             <Msg>[A szállítás adatai/Szállítmány címzettjének adatai]  A címzett-város/község megadása kötelező, ha a bejelentés típus 1-es vagy 6-os!  (Hibakód=&lt;M066&gt;)</Msg>
         </Message>
-        <Message id="54" msgLevel="fatalerror">
+        <Message id="53" msgLevel="fatalerror">
             <CalcId>50</CalcId>
             <Msg>[A szállítás adatai/Szállítmány címzettjének adatai] A címzett-város/község nem megadható, ha a bejelentés típus 2-es, 4-es vagy 5-ös!  (Hibakód=&lt;M067&gt;)</Msg>
         </Message>
-        <Message id="55" msgLevel="fatalerror">
+        <Message id="54" msgLevel="fatalerror">
             <CalcId>51</CalcId>
             <Msg>[A szállítás adatai/Szállítmány címzettjének adatai] A címzett-közterület neve megadása kötelező, ha a bejelentés típus 1-es vagy 6-os!  (Hibakód=&lt;M068&gt;)</Msg>
         </Message>
-        <Message id="56" msgLevel="fatalerror">
+        <Message id="55" msgLevel="fatalerror">
             <CalcId>52</CalcId>
             <Msg>[A szállítás adatai/Szállítmány címzettjének adatai] A Címzett-közterület neve nem megadható, ha a bejelentés típusa 2-es, 4-es vagy 5-ös!  (Hibakód=&lt;M069&gt;)</Msg>
         </Message>
-        <Message id="57" msgLevel="fatalerror">
+        <Message id="56" msgLevel="fatalerror">
             <CalcId>53</CalcId>
             <Msg>[A szállítás adatai/Szállítmány címzettjének adatai] A Címzett-közterület neve nem megadható, ha a bejelentés típusa 2-es, 4-es vagy 5-ös!  (Hibakód=&lt;M070&gt;)</Msg>
         </Message>
-        <Message id="58" msgLevel="fatalerror">
+        <Message id="57" msgLevel="fatalerror">
             <CalcId>54</CalcId>
             <Msg>[A szállítás adatai/Szállítmány címzettjének adatai] A címzett-közterület jelleg nem adható meg, ha a bejelentés típus 2-es, 4-es vagy 5-ös!  (Hibakód=&lt;M071&gt;)</Msg>
         </Message>
-        <Message id="59" msgLevel="fatalerror">
+        <Message id="58" msgLevel="fatalerror">
             <CalcId>55</CalcId>
             <Msg>[A szállítás adatai/Szállítmány címzettjének adatai] A címzett-házszám megadása kötelező, ha a bejelentés típus 1-es vagy 6-os!  (Hibakód=&lt;M072&gt;)</Msg>
         </Message>
-        <Message id="60" msgLevel="fatalerror">
+        <Message id="59" msgLevel="fatalerror">
             <CalcId>56</CalcId>
             <Msg>[A szállítás adatai/Szállítmány címzettjének adatai] A címzett-házszámot nem kell megadni, ha a bejelentés típus 2-es, 4-es vagy 5-ös!  (Hibakód=&lt;M073&gt;)</Msg>
         </Message>
-        <Message id="61" msgLevel="fatalerror">
+        <Message id="60" msgLevel="fatalerror">
             <CalcId>59</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] Az átvétel napjának megadása kötelező, ha a bejelentés típus  2-es vagy 5-ös!  (Hibakód=&lt;M074&gt;)</Msg>
         </Message>
-        <Message id="62" msgLevel="fatalerror">
+        <Message id="61" msgLevel="fatalerror">
             <CalcId>60</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] Az átvétel napját nem kell megadni, ha a bejelentés típus 1-es, 4-es vagy 6-os!  (Hibakód=&lt;M075&gt;)</Msg>
         </Message>
-        <Message id="63" msgLevel="fatalerror">
+        <Message id="62" msgLevel="fatalerror">
             <CalcId>61</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] Az átvétel időpontjának megadása kötelező, ha a bejelentés típus 2-es vagy 5-ös!  (Hibakód=&lt;M076&gt;)</Msg>
         </Message>
-        <Message id="64" msgLevel="fatalerror">
+        <Message id="63" msgLevel="fatalerror">
             <CalcId>62</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] Az átvétel időpontját nem kell megadni, ha a bejelentés típus 1-es, 4-es vagy 6-os!  (Hibakód=&lt;M077&gt;)</Msg>
         </Message>
-        <Message id="65" msgLevel="fatalerror">
+        <Message id="64" msgLevel="fatalerror">
             <CalcId>126</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] Hibás az idő! (Beírható intervallum: 00:00-23:59)  (Hibakód=&lt;M078&gt;)</Msg>
         </Message>
-        <Message id="66" msgLevel="fatalerror">
+        <Message id="65" msgLevel="fatalerror">
             <CalcId>63</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] Magyarország területére történő belépés várható napjának megadás kötelező, ha a bejelentés típus 1-es vagy 6-os!  (Hibakód=&lt;M079&gt;)</Msg>
         </Message>
-        <Message id="67" msgLevel="fatalerror">
+        <Message id="66" msgLevel="fatalerror">
             <CalcId>64</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] Magyarország területére történő belépés várható napját nem kell megadni, ha a bejelentés típus 2-es, 4-es vagy 5-ös!  (Hibakód=&lt;M080&gt;)</Msg>
         </Message>
-        <Message id="68" msgLevel="fatalerror">
+        <Message id="67" msgLevel="fatalerror">
             <CalcId>65</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] Magyarország területére történő belépés várható időpontjának megadása kötelező, ha a bejelentés típus 1-es vagy 6-os!  (Hibakód=&lt;M081&gt;)</Msg>
         </Message>
-        <Message id="69" msgLevel="fatalerror">
+        <Message id="68" msgLevel="fatalerror">
             <CalcId>66</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] Magyarország területére történő belépés várható időpontját nem kell megadni, ha a bejelentés típus 2-es, 4-es vagy 5-ös!  (Hibakód=&lt;M082&gt;)</Msg>
         </Message>
-        <Message id="70" msgLevel="fatalerror">
+        <Message id="69" msgLevel="fatalerror">
             <CalcId>127</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] Hibás az idő! (Beírható intervallum: 00:00-23:59)  (Hibakód=&lt;M083&gt;)</Msg>
         </Message>
-        <Message id="71" msgLevel="fatalerror">
+        <Message id="70" msgLevel="fatalerror">
             <CalcId>68</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] Magyarország területére történő belépés helyének megadása kötelező, ha a bejelentés típus 1-es vagy 6-os!  (Hibakód=&lt;M084&gt;)</Msg>
         </Message>
-        <Message id="72" msgLevel="fatalerror">
+        <Message id="71" msgLevel="fatalerror">
             <CalcId>69</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] Magyarország területére történő belépés helyét nem kell megadni, ha a bejelentés típus 2-es, 4-es vagy 5-ös!   (Hibakód=&lt;M085&gt;)</Msg>
         </Message>
-        <Message id="73" msgLevel="fatalerror">
+        <Message id="72" msgLevel="fatalerror">
             <CalcId>70</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] A belépés helyét-város/község kötelező kitölteni, ha a bejelentés típus 1-es vagy 6-os!   (Hibakód=&lt;M086&gt;)</Msg>
         </Message>
-        <Message id="74" msgLevel="fatalerror">
+        <Message id="73" msgLevel="fatalerror">
             <CalcId>71</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] A belépés helyét-város/község nem kell kitölteni, ha a bejelentés típus 2-es, 4-es vagy 5-ös!  (Hibakód=&lt;M087&gt;)</Msg>
         </Message>
-        <Message id="75" msgLevel="fatalerror">
+        <Message id="74" msgLevel="fatalerror">
             <CalcId>72</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] Magyarországi útvonal megadása kötelező, ha a bejelentés típus 1-es vagy 6-os!  (Hibakód=&lt;M088&gt;)</Msg>
         </Message>
-        <Message id="76" msgLevel="fatalerror">
+        <Message id="75" msgLevel="fatalerror">
             <CalcId>73</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] Magyarországi útvonalat nem kell kitölteni, ha a bejelentés típus 2-es, 4-es vagy 5-ös!  (Hibakód=&lt;M089&gt;)</Msg>
         </Message>
-        <Message id="77" msgLevel="fatalerror">
+        <Message id="76" msgLevel="fatalerror">
             <CalcId>74</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] A kilépés várható napjának megadás kötelező, ha a bejelentés típus 1-es vagy 6-os!  (Hibakód=&lt;M090&gt;)</Msg>
         </Message>
-        <Message id="78" msgLevel="fatalerror">
+        <Message id="77" msgLevel="fatalerror">
             <CalcId>75</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] A kilépés várható napját nem kell megadni, ha a bejelentés típus 2-es, 4-es vagy 5-ös!  (Hibakód=&lt;M091&gt;)</Msg>
         </Message>
-        <Message id="79" msgLevel="fatalerror">
+        <Message id="78" msgLevel="fatalerror">
             <CalcId>79</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] A kilépés várható idejének megadás kötelező, ha a bejelentés típus 1-es vagy 6-os!  (Hibakód=&lt;M092&gt;)</Msg>
         </Message>
-        <Message id="80" msgLevel="fatalerror">
+        <Message id="79" msgLevel="fatalerror">
             <CalcId>80</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] A kilépés várható idejét nem kell megadni, ha a bejelentés típus 2-es, 4-es vagy 5-ös!  (Hibakód=&lt;M093&gt;)</Msg>
         </Message>
-        <Message id="81" msgLevel="fatalerror">
+        <Message id="80" msgLevel="fatalerror">
             <CalcId>128</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] Hibás az idő! (Beírható intervallum: 00:00-23:59)  (Hibakód=&lt;M094&gt;)</Msg>
         </Message>
-        <Message id="82" msgLevel="fatalerror">
+        <Message id="81" msgLevel="fatalerror">
             <CalcId>82</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] Magyarország területéről történő kilépés helye-irányítószám megadása kötelező, ha a bejelentés típusa 1-es vagy 6-os!  (Hibakód=&lt;M095&gt;)</Msg>
         </Message>
-        <Message id="83" msgLevel="fatalerror">
+        <Message id="82" msgLevel="fatalerror">
             <CalcId>83</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] Magyarország területéről történő kilépés helye-irányítószámot nem kell megadni, ha a bejelentés típus 2-es, 4-es vagy 5-ös!  (Hibakód=&lt;M096&gt;)</Msg>
         </Message>
-        <Message id="84" msgLevel="fatalerror">
+        <Message id="83" msgLevel="fatalerror">
             <CalcId>84</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] A kilépés helye-város/község megadása kötelező, ha a bejelentés típus 1-es vagy 6-os!  (Hibakód=&lt;M097&gt;)</Msg>
         </Message>
-        <Message id="85" msgLevel="fatalerror">
+        <Message id="84" msgLevel="fatalerror">
             <CalcId>85</CalcId>
             <Msg>[A szállítás adatai/Határátlépés adatai] A kilépés helye-város/községet nem kell megadni, ha a bejelentés típus 2-es, 4-es vagy 5-ös!  (Hibakód=&lt;M098&gt;)</Msg>
         </Message>
-        <Message id="86" msgLevel="fatalerror">
+        <Message id="85" msgLevel="fatalerror">
             <CalcId>158</CalcId>
             <CalcId>158</CalcId>
             <CalcId>158</CalcId>
@@ -6138,7 +6135,7 @@
             <CalcId>158</CalcId>
             <Msg>[Termék adatok/Termék adatok] Ha a bejelentés típus 6-os, akkor kötelező megadni a KN-kódot!  (Hibakód=&lt;M113&gt;)</Msg>
         </Message>
-        <Message id="87" msgLevel="fatalerror">
+        <Message id="86" msgLevel="fatalerror">
             <CalcId>117</CalcId>
             <CalcId>117</CalcId>
             <CalcId>117</CalcId>
@@ -6163,7 +6160,7 @@
             <CalcId>117</CalcId>
             <Msg>[Termék adatok/Termék adatok] A fajtakódot kötelező megadni, ha bejelentés típus 2-es, 4-es vagy 5-ös!   (Hibakód=&lt;M110&gt;)</Msg>
         </Message>
-        <Message id="88" msgLevel="fatalerror">
+        <Message id="87" msgLevel="fatalerror">
             <CalcId>119</CalcId>
             <CalcId>119</CalcId>
             <CalcId>119</CalcId>
@@ -6188,7 +6185,7 @@
             <CalcId>119</CalcId>
             <Msg>[Termék adatok/Termék adatok] A fajtakódot nem kell megadni, ha bejelentés típus 1-es vagy 6-os!  (Hibakód=&lt;M111&gt;)</Msg>
         </Message>
-        <Message id="89" msgLevel="fatalerror">
+        <Message id="88" msgLevel="fatalerror">
             <CalcId>157</CalcId>
             <CalcId>157</CalcId>
             <CalcId>157</CalcId>
@@ -6213,7 +6210,7 @@
             <CalcId>157</CalcId>
             <Msg>[Termék adatok/Termék adatok] Ha a bejelentés típus 5-ös, akkor a fajtakód 070, 071, 086, 087, 090, 091 lehet!  (Hibakód=&lt;M112&gt;)</Msg>
         </Message>
-        <Message id="90" msgLevel="fatalerror">
+        <Message id="89" msgLevel="fatalerror">
             <CalcId>160</CalcId>
             <CalcId>160</CalcId>
             <CalcId>160</CalcId>
@@ -6238,7 +6235,7 @@
             <CalcId>160</CalcId>
             <Msg>[Termék adatok/Termék adatok] Ha a bejelentés típus 6-os, akkor kötelező megadni a termék megnevezését!   (Hibakód=&lt;M114&gt;)</Msg>
         </Message>
-        <Message id="91" msgLevel="fatalerror">
+        <Message id="90" msgLevel="fatalerror">
             <CalcId>136</CalcId>
             <CalcId>136</CalcId>
             <CalcId>136</CalcId>
@@ -6263,7 +6260,7 @@
             <CalcId>136</CalcId>
             <Msg>[Termék adatok/Termék adatok] A mennyiséget kötelező megadni és az nem lehet nulla!  (Hibakód=&lt;M115&gt;)</Msg>
         </Message>
-        <Message id="92" msgLevel="fatalerror">
+        <Message id="91" msgLevel="fatalerror">
             <CalcId>159</CalcId>
             <CalcId>159</CalcId>
             <CalcId>159</CalcId>
@@ -6288,7 +6285,7 @@
             <CalcId>159</CalcId>
             <Msg>[Termék adatok/Termék adatok] Ha a bejelentés típus 6-os, akkor kötelező megadni a termék mennyiségét!   (Hibakód=&lt;M116&gt;)</Msg>
         </Message>
-        <Message id="93" msgLevel="fatalerror">
+        <Message id="92" msgLevel="fatalerror">
             <CalcId>148</CalcId>
             <CalcId>148</CalcId>
             <CalcId>148</CalcId>
@@ -6313,7 +6310,7 @@
             <CalcId>148</CalcId>
             <Msg>[Termék adatok/Termék adatok] Dohánygyártmány terméknél a kiszerelést meg kell adni!  (Hibakód=&lt;M117&gt;)</Msg>
         </Message>
-        <Message id="94" msgLevel="fatalerror">
+        <Message id="93" msgLevel="fatalerror">
             <CalcId>152</CalcId>
             <CalcId>152</CalcId>
             <CalcId>152</CalcId>
@@ -6338,7 +6335,7 @@
             <CalcId>152</CalcId>
             <Msg>[Termék adatok/Termék adatok] Dohánygyártmány terméknél a kiszerelés értéke nem lehet nulla!  (Hibakód=&lt;M118&gt;)</Msg>
         </Message>
-        <Message id="95" msgLevel="fatalerror">
+        <Message id="94" msgLevel="fatalerror">
             <CalcId>153</CalcId>
             <CalcId>153</CalcId>
             <CalcId>153</CalcId>
@@ -6363,7 +6360,7 @@
             <CalcId>153</CalcId>
             <Msg>[Termék adatok/Termék adatok] Dohánygyártmánynál a fajtakód lehet 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 086, 087, 090, 091 és kitöltése kötelező!  (Hibakód=&lt;M119&gt;)</Msg>
         </Message>
-        <Message id="96" msgLevel="fatalerror">
+        <Message id="95" msgLevel="fatalerror">
             <CalcId>161</CalcId>
             <CalcId>161</CalcId>
             <CalcId>161</CalcId>
@@ -6388,7 +6385,7 @@
             <CalcId>161</CalcId>
             <Msg>[Termék adatok/Termék adatok] Ha a bejelentés típus 6-os, akkor a nem kell megadni a dohánygyártmány kiszerelését!  (Hibakód=&lt;M120&gt;)</Msg>
         </Message>
-        <Message id="97" msgLevel="fatalerror">
+        <Message id="96" msgLevel="fatalerror">
             <CalcId>150</CalcId>
             <CalcId>150</CalcId>
             <CalcId>150</CalcId>
@@ -6413,7 +6410,7 @@
             <CalcId>150</CalcId>
             <Msg>[Termék adatok/Termék adatok] Ha a bejelentett termék dohánygyártmány, akkor dohánygyártmány kiskereskedelmi árát kötelező megadni!  (Hibakód=&lt;M107&gt;)</Msg>
         </Message>
-        <Message id="98" msgLevel="fatalerror">
+        <Message id="97" msgLevel="fatalerror">
             <CalcId>151</CalcId>
             <CalcId>151</CalcId>
             <CalcId>151</CalcId>
@@ -6438,7 +6435,7 @@
             <CalcId>151</CalcId>
             <Msg>[Termék adatok/Termék adatok] A dohánygyártmány kiskereskedelmi ára csak nullánál nagyobb lehet!  (Hibakód=&lt;M108&gt;)</Msg>
         </Message>
-        <Message id="99" msgLevel="fatalerror">
+        <Message id="98" msgLevel="fatalerror">
             <CalcId>154</CalcId>
             <CalcId>154</CalcId>
             <CalcId>154</CalcId>
@@ -6463,7 +6460,7 @@
             <CalcId>154</CalcId>
             <Msg>[Termék adatok/Termék adatok] A fajtakódot csak dohánygyártmány terméknél kell megadni!  (Hibakód=&lt;M109&gt;)</Msg>
         </Message>
-        <Message id="100" msgLevel="fatalerror">
+        <Message id="99" msgLevel="fatalerror">
             <CalcId>162</CalcId>
             <CalcId>162</CalcId>
             <CalcId>162</CalcId>
@@ -6488,23 +6485,23 @@
             <CalcId>162</CalcId>
             <Msg>[Termék adatok/Termék adatok] Ha a bejelentés típus 6-os, akkor a nem kell megadni a dohánygyártmány kiskereskedelmi árát!  (Hibakód=&lt;M121&gt;)</Msg>
         </Message>
-        <Message id="101" msgLevel="error">
-            <CalcId>100024</CalcId>
-            <CalcId>100020</CalcId>
-            <CalcId>100014</CalcId>
-            <CalcId>100025</CalcId>
+        <Message id="100" msgLevel="error">
+            <CalcId>100046</CalcId>
+            <CalcId>100042</CalcId>
+            <CalcId>100036</CalcId>
+            <CalcId>100047</CalcId>
+            <CalcId>100048</CalcId>
+            <CalcId>100049</CalcId>
+            <CalcId>100050</CalcId>
+            <CalcId>100051</CalcId>
+            <CalcId>100035</CalcId>
             <CalcId>100026</CalcId>
-            <CalcId>100027</CalcId>
-            <CalcId>100028</CalcId>
-            <CalcId>100029</CalcId>
-            <CalcId>100013</CalcId>
-            <CalcId>100004</CalcId>
-            <CalcId>100012</CalcId>
-            <CalcId>100010</CalcId>
-            <CalcId>100011</CalcId>
-            <CalcId>100021</CalcId>
-            <CalcId>100022</CalcId>
-            <CalcId>100023</CalcId>
+            <CalcId>100034</CalcId>
+            <CalcId>100032</CalcId>
+            <CalcId>100033</CalcId>
+            <CalcId>100043</CalcId>
+            <CalcId>100044</CalcId>
+            <CalcId>100045</CalcId>
             <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
         </Message>
         <SearchFieldGroupId>120002</SearchFieldGroupId>
